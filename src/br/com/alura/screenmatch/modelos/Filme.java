@@ -1,55 +1,14 @@
 package br.com.alura.screenmatch.modelos;
 
-public class Filme {
+public class Filme extends Titulo {
+    private String diretor;
 
-    public String nome;
-    private int anoDeLancamento;
-    private  int somaAvaliacao;
-    private double totalDeAvaliacao;
-    private  int duracaoEmMinutos;
-    private double avaliacao;
-
-    public int getSomaAvaliacao(){
-        return somaAvaliacao;
+    public String getDiretor() {
+        return diretor;
     }
 
-    public double getTotalDeAvaliacao(){
-        return totalDeAvaliacao;
-
+    public void setDiretor(String diretor) {
+        this.diretor = diretor;
     }
-
-    public void setNome(String nome) {
-        this.nome = nome;
-    }
-
-    public void setAnoDeLancamento(int anoDeLancamento) {
-        this.anoDeLancamento = anoDeLancamento;
-    }
-
-    public void setDuracaoEmSegundos(int duracaoEmSegundos) {
-        this.duracaoEmMinutos = duracaoEmSegundos;
-    }
-
-    public void exibirFichaTecnica() {
-
-        System.out.println(nome);
-        System.out.println("Ano de Lançamento:" + anoDeLancamento);
-        System.out.println("Duração em Segundos: " + duracaoEmMinutos);
-    }
-
-    public void avalia (double nota){
-
-        somaAvaliacao += nota;
-        totalDeAvaliacao++;
-
-
-    }
-
-    public double pegaMedia(){
-        return somaAvaliacao / totalDeAvaliacao;
-
-
-    }
-
 }
 

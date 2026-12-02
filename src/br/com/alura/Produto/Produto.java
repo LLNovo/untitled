@@ -22,7 +22,7 @@ public class Produto {
     }
 
     public void aplicarDesconto (double valor){
-        System.out.println("Produto: R$" + getnome());
+        System.out.println("Produto: " + getnome());
         System.out.println("Valor original: R$" +getpreco());
         System.out.println("Digite o Valor de desconto: ");
         preco = preco*(valor/100);
